@@ -315,7 +315,7 @@ Borders are quiet and usually one pixel. Selected tabs use an inset bottom bar, 
 
 ### Navigation
 
-The sticky navy header carries the official tertiary FCI logo and exactly five primary destinations. Links maintain a 44px target and use lime-on-navy current state. At smaller widths, Register remains visible while space permits; Menu opens a single-column, keyboard-operable disclosure and returns focus on Escape.
+The sticky navy header carries the official tertiary FCI logo and six primary destinations, with Travel immediately after Hotel. Links maintain a 44px target and use lime-on-navy current state. At smaller widths, Register remains visible while space permits; Menu opens a single-column, keyboard-operable disclosure and returns focus on Escape.
 
 ### Registration Tabs
 
